@@ -7,9 +7,10 @@ Welcome to the example1 wiki!
 |name | gender | age |
  --- |---| ---|
 |elisa |female | 26 |
+|rachana |female | 24 |
 
 ### templates
-[rachanadudala@gmail.com](mailto:rachanadudala@gmail.com)
+[rachanadudala@gmail.com](mailto:rohith556@gmail.com)
 #### summary
 <div align="left">
     <a href="https://www.youtube.com/watch?v=cOMYE6CQVOk">
