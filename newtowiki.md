@@ -7,6 +7,7 @@ Welcome to the example1 wiki!
 |name | gender | age |
  --- |---| ---|
 |elisa | female | 26 |
+|https://github.com/rachanagoundla/example1/blob/main/pedanana%20pics2%20049.jpg
 ### templates
 [rachanadudala@gmail.com](mailto:rachanadudala@gmail.com)
 #### summary
